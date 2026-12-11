@@ -1,14 +1,19 @@
-# Siying Liu — Project Portfolio
+# Siying Liu — Data Analytics Portfolio
 
-A static, GitHub Pages–ready version of Siying Liu’s data analytics portfolio.
+I use econometrics, statistics, and machine learning to study questions about health, travel, and the economy. The seven projects below link to my analyses and the materials behind them.
 
-The site includes selected analysis projects, reports, datasets, source files, and a résumé.
+[Visit my portfolio website](https://lsyyy1001.github.io/portfolio/)
 
-## Columbia group projects
+## Projects
 
-| Project | What we found | Files |
-|---|---|---|
-| [World Happiness Classification](projects/Project_1/Project_1.ipynb) | Across 137 countries, social support and its interaction with GDP per capita contributed most to our neural network’s predictions. | [Datasets](projects/Project_1/data/) · [Starter notebook](projects/Project_1/Project_1_starter.ipynb) |
-| [Chest X-ray Classification](projects/Project_2/Project_2.ipynb) | Our fine-tuned ResNet50 classified 95.5% of test images correctly across three categories, compared with 93.7% for the baseline. | [Starter notebook](projects/Project_2/Project_2_starter.ipynb) |
+| Project | Methods | Research highlights | Materials |
+|---|---|---|---|
+| [Predicting National Happiness](projects/Predicting%20National%20Happiness/) | Python · Model interpretation | Our Columbia team classified 137 countries into five happiness levels. Social support and its interaction with GDP per capita contributed most to the neural network’s predictions. | [Notebook](projects/Predicting%20National%20Happiness/Project_1.ipynb) · [Starter](projects/Predicting%20National%20Happiness/Project_1_starter.ipynb) · [Data](projects/Predicting%20National%20Happiness/data/) |
+| [Chest X-Ray Classification with Transfer Learning](projects/Chest%20X-Ray%20Classification%20with%20Transfer%20Learning/) | Python · Computer vision | Our Columbia team compared five models on three chest X-ray categories. Fine-tuned ResNet50 reached 95.5% test accuracy, compared with 93.7% for the baseline. | [Notebook](projects/Chest%20X-Ray%20Classification%20with%20Transfer%20Learning/Project_2.ipynb) · [Starter](projects/Chest%20X-Ray%20Classification%20with%20Transfer%20Learning/Project_2_starter.ipynb) |
+| [Predicting Holiday Flight Disruptions](projects/Predicting%20Holiday%20Flight%20Disruptions/) | R · Logistic regression | Analyzed more than 150,000 U.S. flight records from the 2023 holiday season. The cancellation model achieved an AUC of 0.888. | [Report](projects/airline-project.pdf) · [Code](projects/Predicting%20Holiday%20Flight%20Disruptions/analysis.Rmd) · [Data](projects/Predicting%20Holiday%20Flight%20Disruptions/dataset.zip) |
+| [Heart Disease Prediction with Machine Learning](projects/Heart%20Disease%20Prediction%20with%20Machine%20Learning/) | R · Feature selection | Compared three ways to select clinical variables and evaluated how well the resulting models predicted heart disease. | [Report](projects/heart-disease.pdf) · [Code](projects/Heart%20Disease%20Prediction%20with%20Machine%20Learning/analysis.Rmd) · [Data](projects/Heart%20Disease%20Prediction%20with%20Machine%20Learning/dataset.csv) |
+| [Ice Cream Machine Reliability in Wisconsin](projects/Ice%20Cream%20Machine%20Reliability%20in%20Wisconsin/) | R · Hypothesis testing | Compared McDonald’s locations in Wisconsin with those in the rest of the U.S. A smaller share of Wisconsin machines were reported broken in the snapshot (p = 0.00983). | [Report](projects/ice-cream-machines.pdf) · [Code](projects/Ice%20Cream%20Machine%20Reliability%20in%20Wisconsin/analysis.Rmd) · [Data](projects/Ice%20Cream%20Machine%20Reliability%20in%20Wisconsin/dataset.csv) |
+| [Pollution and Population Growth Across Three Countries](projects/Pollution%20and%20Population%20Growth%20Across%20Three%20Countries/) | Python · Trend analysis | Aligned 20 years of data from the U.S., China, and India to examine how pollution and population growth varied across countries. | [Report](projects/pollution-population.pdf) · [Code](projects/Pollution%20and%20Population%20Growth%20Across%20Three%20Countries/analysis.ipynb) · [Data](projects/Pollution%20and%20Population%20Growth%20Across%20Three%20Countries/dataset.csv) |
+| [Unemployment and Personal Saving in the United States](projects/Unemployment%20and%20Personal%20Saving%20in%20the%20United%20States/) | Stata · Econometrics | Used 789 monthly observations from the Federal Reserve’s FRED database to study the relationship between unemployment and the personal saving rate. | [Report](projects/unemployment-saving.pdf) · [Code](projects/Unemployment%20and%20Personal%20Saving%20in%20the%20United%20States/analysis.do) · [Unemployment data](https://fred.stlouisfed.org/series/UNRATE) · [Saving data](https://fred.stlouisfed.org/series/PSAVERT) |
 
-We completed these projects for Columbia’s QMSS 5074 course in advanced machine learning. Open the World Happiness notebook from its project folder to load the two CSVs. The chest X-ray notebook includes instructions for accessing the separate image dataset in Google Colab.
+The happiness and chest X-ray projects were team projects for Advanced Machine Learning (QMSS 5074) at Columbia University. The happiness notebook reads the two CSVs in its data folder. The chest X-ray notebook explains how to access the image dataset in Google Colab.
