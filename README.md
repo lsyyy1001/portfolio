@@ -1,6 +1,6 @@
 # Siying Liu — Data Analytics Portfolio
 
-I use econometrics, statistics, and machine learning to study questions about health, travel, and the economy. The seven projects below link to my analyses and the materials behind them.
+I use econometrics, statistics, and machine learning to study questions about health, travel, and the economy. The eight projects below link to my analyses and the materials behind them.
 
 [Visit my portfolio website](https://lsyyy1001.github.io/portfolio/)
 
@@ -8,6 +8,7 @@ I use econometrics, statistics, and machine learning to study questions about he
 
 | Project | Methods | Research highlights | Materials |
 |---|---|---|---|
+| [Predicting Credit Card Default](projects/Credit%20Risk%20Analysis/credit-card-default.ipynb) | Python · Credit risk modeling | Compared three models for next-month default. The random forest had the lowest test error, and recent repayment status was its most important feature. | [Notebook](projects/Credit%20Risk%20Analysis/credit-card-default.ipynb) · [Data](projects/Credit%20Risk%20Analysis/data/default%20of%20credit%20card%20clients.xls) |
 | [Predicting National Happiness](projects/Predicting%20National%20Happiness/) | Python · Model interpretation | Our Columbia team classified 137 countries into five happiness levels. Social support and its interaction with GDP per capita contributed most to the neural network’s predictions. | [Notebook](projects/Predicting%20National%20Happiness/Project_1.ipynb) · [Starter](projects/Predicting%20National%20Happiness/Project_1_starter.ipynb) · [Data](projects/Predicting%20National%20Happiness/data/) |
 | [Chest X-Ray Classification with Transfer Learning](projects/Chest%20X-Ray%20Classification%20with%20Transfer%20Learning/) | Python · Computer vision | Our Columbia team compared five models on three chest X-ray categories. Fine-tuned ResNet50 reached 95.5% test accuracy, compared with 93.7% for the baseline. | [Notebook](projects/Chest%20X-Ray%20Classification%20with%20Transfer%20Learning/Project_2.ipynb) · [Starter](projects/Chest%20X-Ray%20Classification%20with%20Transfer%20Learning/Project_2_starter.ipynb) |
 | [Predicting Holiday Flight Disruptions](projects/Predicting%20Holiday%20Flight%20Disruptions/) | R · Logistic regression | Analyzed more than 150,000 U.S. flight records from the 2023 holiday season. The cancellation model achieved an AUC of 0.888. | [Report](projects/airline-project.pdf) · [Code](projects/Predicting%20Holiday%20Flight%20Disruptions/analysis.Rmd) · [Data](projects/Predicting%20Holiday%20Flight%20Disruptions/dataset.zip) |
